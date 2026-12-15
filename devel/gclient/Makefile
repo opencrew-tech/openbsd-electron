@@ -30,6 +30,7 @@ EXTRACT_CASES+=cipd-*) \
 	chmod +x ${WRKSRC}/.cipd_client ;;
 
 MODULES =		lang/python
+MODPY_BUILDDEP =	Yes
 
 # google-cloud-sdk for gsutil
 RUN_DEPENDS =		shells/bash \
